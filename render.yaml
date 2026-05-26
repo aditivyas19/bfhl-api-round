@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: bfhl-api-round
+    runtime: docker
+    plan: free
+    repo: https://github.com/aditivyas19/bfhl-api-round
+    branch: main
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeployTrigger: commit
